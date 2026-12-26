@@ -83,7 +83,7 @@
     "@librechat/agents": "^2.4.85",
     "@librechat/data-schemas": "*",
     "@modelcontextprotocol/sdk": "^1.17.1",
-    "axios": "^1.12.1",
+    "axios": "^1.23.0",
     "connect-redis": "^8.1.0",
     "diff": "^7.0.0",
     "eventsource": "^3.0.2",
